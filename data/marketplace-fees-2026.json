@@ -1,0 +1,162 @@
+{
+  "ebay": {
+    "id": "ebay",
+    "lastVerifiedDate": "2026-12-11",
+    "name": "eBay",
+    "officialPolicyUrl": "https://www.ebay.com/help/selling/fees-credits-invoices/selling-fees?id=4822",
+    "sources": {
+      "store": "https://www.ebay.com/help/selling/fees-credits-invoices/store-selling-fees?id=4809",
+      "ads": "https://www.ebay.com/help/selling/ebay-advertising/promoted-listings/suggested-ad-rates?id=5839"
+    },
+    "notes": "Single-item US orders. Standard shipping and tax are included. The first band for guitars and basses is 6.7%. Store subscription costs and special shipping exceptions are excluded.",
+    "standardPct": 13.6,
+    "storePct": 12.7,
+    "mediaPct": 15.3,
+    "guitarPublishedPct": 6.7,
+    "tierUsd": 7500,
+    "storeTierUsd": 2500,
+    "excessPct": 2.35,
+    "shoeAtUsd": 150,
+    "shoePct": 8,
+    "storeShoePct": 7,
+    "smallOrderThroughUsd": 10,
+    "smallFixedUsd": 0.3,
+    "fixedUsd": 0.4,
+    "internationalPct": 1.65,
+    "checks": [
+      "standardPct",
+      "mediaPct",
+      "guitarPublishedPct",
+      "tierUsd",
+      "excessPct",
+      "shoeAtUsd",
+      "shoePct",
+      "smallOrderThroughUsd",
+      "smallFixedUsd",
+      "fixedUsd",
+      "internationalPct"
+    ],
+    "secondaryChecks": {
+      "store": ["storePct", "storeTierUsd", "storeShoePct"]
+    }
+  },
+  "depop": {
+    "id": "depop",
+    "lastVerifiedDate": "2026-12-11",
+    "name": "Depop",
+    "officialPolicyUrl": "https://depophelp.zendesk.com/hc/en-gb/articles/360001791127-Seller-fees-and-charges",
+    "notes": "US Depop Payments. On new listings from March 23, 2026 the boost fee excludes tax and includes shipping only on a seller-arranged label. Apply it only to an attributed sale.",
+    "commissionPct": 0,
+    "processingPct": 3.3,
+    "processingFixedUsd": 0.45,
+    "boostPct": 12,
+    "checks": ["processingPct", "processingFixedUsd", "boostPct"]
+  },
+  "etsy": {
+    "id": "etsy",
+    "lastVerifiedDate": "2026-12-11",
+    "name": "Etsy",
+    "officialPolicyUrl": "https://www.etsy.com/legal/fees/",
+    "sources": {
+      "payments": "https://help.etsy.com/hc/en-us/articles/115015628847-What-are-Payment-Processing-Fees-for-Selling-on-Etsy"
+    },
+    "notes": "US shop, USD bank account, one item. Offsite Ads apply to attributed orders; the $10,000 test uses the preceding 365 days. Marketplace-collected US sales tax is excluded from transaction and ad fees.",
+    "listingUsd": 0.2,
+    "transactionPct": 6.5,
+    "processingPct": 3,
+    "processingFixedUsd": 0.25,
+    "mandatoryAdsPct": 12,
+    "optionalAdsPct": 15,
+    "adsCapUsd": 100,
+    "mandatorySalesUsd": 10000,
+    "checks": [
+      "listingUsd",
+      "transactionPct",
+      "mandatoryAdsPct",
+      "optionalAdsPct",
+      "adsCapUsd",
+      "mandatorySalesUsd"
+    ],
+    "secondaryChecks": {
+      "payments": ["processingPct", "processingFixedUsd"]
+    }
+  },
+  "whatnot": {
+    "id": "whatnot",
+    "lastVerifiedDate": "2026-12-11",
+    "name": "Whatnot",
+    "officialPolicyUrl": "https://help.whatnot.com/hc/en-us/articles/4847069165965-Whatnot-seller-fees",
+    "notes": "Commission uses the winning bid; processing uses the checkout total. Set the slider to your applicable category and volume rate. Buyer-paid Whatnot postage is not seller revenue. Category-specific waivers are not automatic.",
+    "commissionPct": 8,
+    "processingPct": 2.9,
+    "processingFixedUsd": 0.3,
+    "checks": ["commissionPct", "processingPct", "processingFixedUsd"]
+  },
+  "poshmark": {
+    "id": "poshmark",
+    "lastVerifiedDate": "2026-12-11",
+    "name": "Poshmark",
+    "officialPolicyUrl": "https://support.poshmark.com/s/article/297755057?language=en_US",
+    "notes": "US sale price alone determines the fee. Seller-funded postage discounts reduce earnings separately. Buyer-paid platform postage is not seller revenue.",
+    "tierUsd": 15,
+    "belowFixedUsd": 2.95,
+    "commissionPct": 20,
+    "checks": ["tierUsd", "belowFixedUsd", "commissionPct"]
+  },
+  "mercari": {
+    "id": "mercari",
+    "lastVerifiedDate": "2026-12-11",
+    "name": "Mercari",
+    "officialPolicyUrl": "https://www.mercari.com/us/help_center/article/169/",
+    "notes": "Current US listing structure. Buyer-paid shipping is included in the selling fee. For a buyer-paid prepaid label, mark the shipping as retained by the platform.",
+    "commissionPct": 10,
+    "processingPct": 0,
+    "checks": ["commissionPct"]
+  },
+  "grailed": {
+    "id": "grailed",
+    "lastVerifiedDate": "2026-12-11",
+    "name": "Grailed",
+    "officialPolicyUrl": "https://support.grailed.com/hc/en-us/articles/30282580172045-What-are-the-fees",
+    "sources": {
+      "payments": "https://support.grailed.com/hc/en-us/articles/30299544492301-Does-Grailed-charge-a-payment-processing-fee"
+    },
+    "notes": "Under-$120 tier effective May 20, 2026. A Grailed Label excludes buyer shipping from both the commission base and the threshold; self-shipping includes it. Processing assumes a US Stripe-onboarded seller.",
+    "tierUsd": 120,
+    "lowPct": 6,
+    "minUsd": 1.99,
+    "standardPct": 9,
+    "processingPct": 3.49,
+    "internationalPct": 4.99,
+    "processingFixedUsd": 0.49,
+    "checks": ["tierUsd", "lowPct", "minUsd", "standardPct"],
+    "secondaryChecks": {
+      "payments": ["processingPct", "internationalPct", "processingFixedUsd"]
+    }
+  },
+  "tiktok_shop": {
+    "id": "tiktok_shop",
+    "lastVerifiedDate": "2026-12-11",
+    "name": "TikTok Shop",
+    "officialPolicyUrl": "https://seller-us.tiktok.com/university/essay?knowledge_id=5988482086864682",
+    "sources": {
+      "affiliate": "https://seller-us.tiktok.com/university/essay?knowledge_id=2163045977507636"
+    },
+    "notes": "Selected high-value category promotion: October 30 through December 31, 2026 (Pacific). Only the eligible excess gets the reduced rate. Creator commission assumes the seller-funded discount and no refunds.",
+    "standardPct": 6,
+    "specialPct": 5,
+    "excessPct": 2.9,
+    "coinThresholdUsd": 1500,
+    "generalThresholdUsd": 3000,
+    "luxuryThresholdUsd": 4500,
+    "promotionEnds": "2026-12-31",
+    "checks": [
+      "standardPct",
+      "specialPct",
+      "excessPct",
+      "coinThresholdUsd",
+      "generalThresholdUsd",
+      "luxuryThresholdUsd"
+    ]
+  }
+}

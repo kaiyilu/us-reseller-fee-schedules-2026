@@ -1,0 +1,26 @@
+{
+  "name": "us-reseller-fee-schedules-2026",
+  "version": "1.0.0",
+  "description": "2026 US 8-marketplace reseller fee schedules (JSON) and penny-exact integer-cent forward & reverse-pricing TypeScript reference engine.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "test": "node --test test/fee-engine.test.mjs"
+  },
+  "homepage": "https://resellerfeehub.com/",
+  "keywords": [
+    "reseller",
+    "marketplace-fees",
+    "ebay-fees",
+    "poshmark-fees",
+    "depop-fees",
+    "mercari-fees",
+    "etsy-fees",
+    "grailed-fees",
+    "whatnot-fees",
+    "tiktok-shop-fees"
+  ]
+}
